@@ -4,9 +4,10 @@ class SurveyManager {
   }
   addParticipant(name) {
     this.participants.push(name);
-    console.log(`Added ${name} to the survey.`);
+    console.log(`Welcome aboard, ${name}!`);
   }
 }
 
 const survey = new SurveyManager();
 survey.addParticipant('Zsuzsanna Kocsis');
+ lggmtkdy
